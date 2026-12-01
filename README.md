@@ -41,9 +41,14 @@ O relatório sai em `relatorio.html`.
 
 ## Uso de LLMs
 
-- Ferramenta: [Claude, Opus 5.5].
-- Partes em que foi usada: checklist das etapas, rascunho das funções, do relatório e do workflow. 
-Utilizado também para solucionar erros durante a construção do trabalho e que levaria mais tempo do que o disponível.
-- Como o resultado foi conferido: a conferência
-  do pipeline reproduz as linhas, os meses sem registro e as somas do
-  `LEIA-ME.txt`;
+- Ferramenta: Claude (Opus 5.5).
+- Partes em que foi usada: checklist das etapas, rascunho das funções, do
+  relatório e do workflow. Também foi usada para resolver erros durante a
+  construção do trabalho, que levariam mais tempo do que o disponível.
+- Como o resultado foi conferido: a conferência do pipeline reproduz as
+  linhas, os meses sem registro e as somas do `LEIA-ME.txt`. Os números
+  citados no relatório foram comparados com as tabelas geradas. O
+  pipeline foi rodado em um clone limpo do repositório, com
+  `renv::restore()` e `targets::tar_make()`, e terminou sem erros, com o
+  relatório gerado. O `lintr::lint_dir()` não apontou avisos e o check do
+  GitHub Actions ficou verde.
